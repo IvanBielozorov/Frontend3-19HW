@@ -28,7 +28,7 @@ function onvalidationInputElClick(event) {
     const requiredLength = Number(input.dataset.length);
     const currentLength = input.value.trim().length;
 
-    if (currentLength === requiredLength) {
+    if (currentLength >= requiredLength) {
         input.classList.add("valid");
         input.classList.remove("invalid");
     } else {
